@@ -137,6 +137,7 @@ Testing ensures the correctness, reliability, and quality of software. This list
 
 ## Learning Resources
 
+- [Steam game QA checklist](https://agents.reseorch-ai.com/checklists/steam-qa) - Practice reproducing a save bug by comparing a checkpoint, coin balance, and gate state across two loads of the same save.
 - [Testing JavaScript by Kent C. Dodds](https://testingjavascript.com/) - Hands-on testing courses.
 - [Google Testing Blog](https://testing.googleblog.com/) - Testing strategies and tools.
 - [Awesome Test Automation](https://github.com/atinfo/awesome-test-automation) - Curated test automation list.
