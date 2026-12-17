@@ -86,6 +86,7 @@ Testing ensures the correctness, reliability, and quality of software. This list
 - [axe-core](https://github.com/dequelabs/axe-core) - Open-source accessibility testing engine by Deque, the industry standard used by Chrome DevTools and Microsoft.
 - [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Built-in Chrome DevTools auditing for accessibility alongside performance, SEO, and best practices.
 - [Pa11y](https://pa11y.org/) - Command-line accessibility testing tool, ideal for CI/CD pipeline integration and automated workflows.
+- [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free browser-local WebVTT and SubRip video caption accessibility checker that audits per-line character limits, reading speed, cue dwell duration, and mobile safe-zone margins.
 - [WAVE](https://wave.webaim.org/) - Browser extension providing visual accessibility evaluation with issue icons overlaid on the page.
 
 ## Test Automation
