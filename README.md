@@ -142,6 +142,7 @@ Testing ensures the correctness, reliability, and quality of software. This list
 - [Google Testing Blog](https://testing.googleblog.com/) - Testing strategies and tools.
 - [Awesome Test Automation](https://github.com/atinfo/awesome-test-automation) - Curated test automation list.
 - [How to test inventory oversell during concurrent checkouts](https://proofskiff.com/test-inventory-oversell-concurrent-checkouts/) - Compares orders and stock reservations after reservation expiry, a checkout retry, and competing purchases of a shared component.
+- [SDETdojo SQL Sandbox](https://sdetdojo.in/sql-sandbox.html) - Free, no-login browser-based SQLite WASM sandbox with 15 graded QA SQL interview queries (joins, NULL handling, CTEs, and window functions).
 
 ## Related Awesome Lists
 
