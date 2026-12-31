@@ -96,6 +96,7 @@ Testing ensures the correctness, reliability, and quality of software. This list
 - [Robot Framework](https://robotframework.org/) — Generic automation framework.
 - [Sahi](https://sahipro.com/) — Web automation and testing tool.
 - [Appium](https://appium.io/) — Automation for mobile apps.
+- [SuiteGrid](https://github.com/libi-dev/suitegrid) – Offline browser-based viewer for comparing JUnit XML reports across CI runs, highlighting retries, new failures, missing tests, slow passes, duplicate IDs, and unknown outcomes.
 
 ## Mocking & Stubbing
 
